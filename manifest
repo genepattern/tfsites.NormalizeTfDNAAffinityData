@@ -1,7 +1,7 @@
 # tfsites.NormalizeTfDnaAffinityData formerly tfsites.defineTFBindingSites.from.PBM 
 #Mon Aug 21 20:23:30 UTC 2023
 JVMLevel=
-LSID=urn\:lsid\:8080.gpserver.ip-172-31-26-71.ip-172-31-26-71.ec2.internal\:genepatternmodules\:706\:1
+LSID=urn\:lsid\:genepattern.org\:module.analysis\:00441
 author=Joe Solvason
 commandLine=python /build/tfsites-webportal/01-normalizeTfDnaAffinityData/01-normalizeTfDnaAffinityData.py -r <raw.data> -b <core.binding.site.definition> -d <DNA.sequence.column> -a <value.column>  -p <header.present> -S <output.image.as.svg> -o <output.filename> -n <normalization.method>
 # -t <reference.relative.affinity.table.output.filename>
