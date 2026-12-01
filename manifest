@@ -153,5 +153,5 @@ src.repo=https://github.com/genepattern/tfsites.DefineTfSites
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=adding normalization methid parameter and renaming affinity.index to value.index
+version=Updated to tfsites docker container v20.1.
 
